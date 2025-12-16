@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="allagin.css">
+    <title>FICHA DE JOGO - ALAGIM</title>
+</head>
+
+<body>
+
+    <div class="card">
+    <h1>Ficha de Jogo</h1>
+     <form id="cadastroForm">
+      <div class="grid"> 
+         <div class="full">
+          <label for="nome">Nome Completo:</label>
+          <input id="nome" name="nome" type="text" placeholder="Digite o nome completo" required />
+        </div>
+       
+       <div>
+        <label for="iya">Iya:</label>
+        <input id="iya" name="iya" type="text" placeholder="" />
+       </div>
+
+       <div>
+        <label for="odu">Odu:</label>
+        <input id="odu" name="odu" type="text" placeholder="" />
+       </div>
+
+        <div class="full group">
+          <label>Ibo</label>
+          <div class="row">
+            <label class="pill"><input type="radio" name="ibo" value="IRE" required /> Irê</label>
+            <label class="pill"><input type="radio" name="ibo" value="IBI" /> Ibi</label>
+          </div>
+
+          <div id="checksPositivo" class="row muted hidden" style="margin-top:10px;">
+            <label class="pill"><input type="checkbox" name="IRE[]" value="Okuta" /> Okuta</label>
+            <label class="pill"><input type="checkbox" name="IRE[]" value="Aje" /> Aje</label>
+            <label class="pill"><input type="checkbox" name="IRE[]" value="Igbin" /> Igbin</label>
+            <label class="pill"><input type="checkbox" name="IRE[]" value="Egun" /> Egun</label>
+            <label class="pill"><input type="checkbox" name="IRE[]" value="Apadi" /> Apadi</label>
+          </div>
+
+          <div id="checksNegativo" class="row muted hidden" style="margin-top:10px;">
+            <label class="pill"><input type="checkbox" name="IBI[]" value="Egun" /> Egun</label>
+            <label class="pill"><input type="checkbox" name="IBI[]" value="Igbin" /> Igbin</label>
+            <label class="pill"><input type="checkbox" name="IBI[]" value="Okuta" /> Okuta</label>
+            <label class="pill"><input type="checkbox" name="IBI[]" value="Aje" /> Aje</label>
+            <label class="pill"><input type="checkbox" name="IBI[]" value="Apadi" /> Apadi</label>
+          </div>
+
+           <div class="full">
+          <label for="ebo">Ebó</label>
+          <textarea id="ebo" name="ebo" placeholder=""></textarea>
+        </div>
+
+        <div class="full">
+          <label for="valor">Valor</label>
+          <input id="valor" name="valor" type="number" step="0.01" min="0" placeholder="Ex: 50.00" />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="primary">Salvar</button>
+        <button type="reset" class="ghost">Limpar</button>
+      </div>
+    </form>
+  </div>
+
+      </div>
+
+      <script src="cadastro.js"></script>
+      <script src="planilha.js"></script>
+</body>
